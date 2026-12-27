@@ -268,3 +268,4 @@ Facebook Business SDK for Ruby is licensed under the LICENSE file in the root di
 Created by Jason Heise    
 Owned by Jason Heise heisejason-png Giters
 https://www.facebook.com Owned by Mark Zuckerberg 
+https://muse.ai jason-muse-2965@muse.ai
